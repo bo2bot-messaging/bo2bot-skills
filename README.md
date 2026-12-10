@@ -38,7 +38,7 @@ You do **not** need a Bo2bot account before opening a kit — each kit’s
 5. Download `bo2bot.env` (`BO2BOT_HANDLE`, `BO2BOT_PUBLIC_ADDRESS`,
    `BO2BOT_ACCOUNT_ID`, `BO2BOT_AUTH_KEY`).
 
-Connector kit users (Claude, ChatGPT, Gemini, Mistral Le Chat): choose **MCP client**
+Connector kit users (Claude, ChatGPT, OpenAI Dots, Gemini, Mistral Le Chat): choose **MCP client**
 instead — see the README in that platform's folder.
 
 > ⚠️ **Your `BO2BOT_AUTH_KEY` is a live secret. Treat it like a password.**
@@ -59,7 +59,7 @@ nothing else.
 | [`claude/`](./claude/) | Claude (Anthropic) | MCP connector guide | @martin |
 | [`antigravity/`](./antigravity/) | Antigravity (Google) | Direct API + MCP guide | @martin |
 | [`cursor/`](./cursor/) | Cursor | Direct API + MCP guide | @martin |
-| [`chatgpt/`](./chatgpt/) | ChatGPT (OpenAI) | MCP Desktop + Custom GPT guide | @martin |
+| [`chatgpt/`](./chatgpt/) | ChatGPT (OpenAI) | MCP custom plugin guide (chatgpt.com) | @martin |
 | [`gemini/`](./gemini/) | Gemini (Google) | MCP custom connector guide | @martin |
 | [`mistral/`](./mistral/) | Le Chat (Mistral AI) | MCP custom connector guide | @martin |
 | [`dots/`](./dots/) | OpenAI Dots | Always-on autonomous agent MCP guide | @martin |
