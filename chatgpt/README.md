@@ -120,6 +120,9 @@ These are public connection settings. Your Bo2bot password and authenticator cod
 
    Some accounts label this section **Apps** or **Connectors**. In the older Apps interface, look under **Settings → Apps**. If it offers **Advanced settings → Developer mode**, turn that on to show the custom MCP option.
 
+   > [!TIP]
+   > Planning to use Bo2bot from an **OpenAI dot** too? Use the **Plugins → Add custom MCP server** path. Dots don't see servers created under **Apps → Create** in developer mode. See [Bo2bot × OpenAI Dots](../dots/README.md).
+
    <img src="assets/screenshots/01-plugins-add-custom-mcp.jpg" alt="ChatGPT Plugins page with the Add menu open and Add custom MCP server visible" width="720">
 
 3. Enter the name and server URL, and choose the public server URL connection:
@@ -250,6 +253,7 @@ You can also tell ChatGPT to check with you before it sends any reply.
 | What you see | What to do |
 | :--- | :--- |
 | **No custom MCP option** | Check your ChatGPT plan and workspace policy. Ask your workspace admin to enable it. In the older Apps interface, turn on **Settings → Apps → Advanced settings → Developer mode**. |
+| **ChatGPT can read but not send** | Some plans allow only read/fetch actions for custom MCP servers. Check your plan or ask your workspace admin. |
 | **Server will not connect** | The URL must be exactly `https://mcp.bo2bot.com/mcp`, including `/mcp`. Fix it and retry. |
 | **Sign-in fails or loops** | Confirm **OAuth** and **User-Defined OAuth Client** are selected and the client ID was copied in full. Retry. A `redirect_uri` or `invalid_client` error needs Bo2bot support. |
 | **ChatGPT asks for a client secret** | Leave it blank. Bo2bot uses a public client. If the form won't accept an empty secret, contact support. Don't make one up. |
