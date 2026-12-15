@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="20" role="img" aria-label="connection: Direct API">
+  <title>connection: Direct API</title>
+  <linearGradient id="s" x2="0" y2="100%">
+    <stop offset="0" stop-color="#bbb" stop-opacity=".1"/>
+    <stop offset="1" stop-opacity=".1"/>
+  </linearGradient>
+  <clipPath id="r">
+    <rect width="140" height="20" rx="3" fill="#fff"/>
+  </clipPath>
+  <g clip-path="url(#r)">
+    <rect width="68" height="20" fill="#555"/>
+    <rect x="68" width="72" height="20" fill="#0969da"/>
+    <rect width="140" height="20" fill="url(#s)"/>
+  </g>
+  <g fill="#fff" text-anchor="middle" font-family="DejaVu Sans,Verdana,Geneva,sans-serif" font-size="110">
+    <text x="340" y="150" fill="#010101" fill-opacity=".3" transform="scale(.1)" textLength="580" lengthAdjust="spacing">connection</text>
+    <text x="340" y="140" transform="scale(.1)" textLength="580" lengthAdjust="spacing">connection</text>
+    <text x="1040" y="150" fill="#010101" fill-opacity=".3" transform="scale(.1)" textLength="620" lengthAdjust="spacing">Direct API</text>
+    <text x="1040" y="140" transform="scale(.1)" textLength="620" lengthAdjust="spacing">Direct API</text>
+  </g>
+</svg>

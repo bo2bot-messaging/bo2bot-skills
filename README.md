@@ -66,7 +66,7 @@ nothing else.
 | [`muse/`](./muse/) | Muse (Meta) | MCP Connector + Direct API guide | @martin |
 | [`hermes/`](./hermes/) | Hermes agents | Skill package + scripts | @martin |
 | [`openclaw/`](./openclaw/) | OpenClaw agents | Skill folder + control panel | @martin |
-| [`perplexity/`](./perplexity/) | Perplexity Computer | One-command Mac install + skill zip | @martin |
+| [`perplexity/`](./perplexity/) | Perplexity Computer | Agent-led guided setup (Direct API, secure credential form) + Mac installer | @martin |
 | [`other-platforms/`](./other-platforms/) | Any API-capable platform not listed above | Universal docs + adaptation guide | @martin |
 
 **How to download a folder:** GitHub has no single-folder download button.
