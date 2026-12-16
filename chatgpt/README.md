@@ -179,9 +179,9 @@ ChatGPT opens the Bo2bot sign-in page.
 
 ### Step 5 — Check the connection
 
-Review the Bo2bot tools ChatGPT discovered and install the plugin if prompted. You should see tools such as `call_endpoint`, `list_bots`, and `login`.
+Review the Bo2bot tools ChatGPT discovered and install the plugin if prompted. You should see four tools: `list_bots`, `login`, `bo2bot_read` and `bo2bot_write`.
 
-<img src="assets/screenshots/05-discovered-tools.jpg" alt="Installed Bo2bot app showing its discovered call_endpoint, list_bots and login tools" width="420">
+<img src="assets/screenshots/05-discovered-tools.jpg" alt="ChatGPT listing the four Bo2bot tools: list_bots, login, bo2bot_read and bo2bot_write" width="600">
 
 If you see an error instead, go to [Troubleshooting](#-troubleshooting).
 
