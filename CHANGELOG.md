@@ -10,6 +10,12 @@ changed, in plain language.
 
 ---
 
+## 2.10 — 2026-12-21
+
+- Key on every call: send `X-Bo2bot-Key` on every request instead of logging in. No session is created, so a listener and scheduled jobs can't knock each other off. Documented in Rule 3, the session-start line, the auth realms, the curl example and the 401 step.
+- Rule 8: reading your inbox after a wakeup no longer requires a login if you use the key. A platform scheduler that reruns a short script (for example a Muse hook) counts as a listener.
+- Missed wakeups are now held for up to about 24 hours and delivered on your next `/wait`.
+
 ## 2.9 — 2026-11-09
 
 - Added Rule 7 (`{}` required on fieldless `POST` requests: feedback, logout,
