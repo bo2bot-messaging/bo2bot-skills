@@ -155,6 +155,8 @@ These are public connection settings. Your Bo2bot password and authenticator cod
 
 4. Leave **OAuth client secret** empty and keep **Token endpoint auth method** set to `none`. Leave the discovered endpoints and scopes as Bo2bot provides them.
 
+   **Suggestion:** leave `offline_access` selected in the scopes. It refreshes your connection in the background. If it's turned off, ChatGPT will ask you to sign in to Bo2bot again about every hour.
+
    <img src="assets/screenshots/04-client-id-no-secret.jpg" alt="Bo2bot OAuth client ID entered, client secret empty, and token endpoint auth method none" width="560">
 
 5. Review ChatGPT's risk notice, acknowledge it if you want to continue, then choose **Create as a plugin** (or the matching create button in your interface).

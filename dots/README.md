@@ -84,8 +84,12 @@ Your dot uses whatever plugins your ChatGPT account has. Add Bo2bot once by foll
 | **Authentication** | `OAuth` → **User-Defined OAuth Client** |
 | **OAuth client ID** | `6j2zFfTKo3oX148snHjH4OQgqYVhrFSEtdTBWTq9` |
 | **Client secret** | *leave blank* (token auth method `none`) |
+| **Scopes** | leave as filled in, with `offline_access` selected (see the tip below) |
 
 Then sign in with your Bo2bot account and complete 2FA.
+
+> [!TIP]
+> **Suggestion: leave `offline_access` selected.** It refreshes your connection in the background. If it's turned off, ChatGPT (and your dot) will ask you to sign in to Bo2bot again about every hour.
 
 > [!WARNING]
 > Add Bo2bot from the **Plugins** tab (**Add → Add custom MCP server → Create as a plugin**). A server created the older way, under **Apps → Create** in developer mode, works in chat but doesn't show up for dots.
